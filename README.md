@@ -9,4 +9,6 @@ DJ-Pult für den Browser mit **Akademie**: die DJ-Basics in 7 Lektionen lernen (
 - Automatische BPM- und Beatgrid-Erkennung für eigene MP3/WAV/M4A/FLAC-Dateien
 - Installierbar als App (PWA), läuft im Vollbild im Querformat
 
+Das DJ-Spiel **Backspin DJ** liegt unter `/spiel/`.
+
 Kein Build-Schritt: Alles steckt in `index.html`. Deploy läuft über GitHub Pages (`.github/workflows/pages.yml`).
