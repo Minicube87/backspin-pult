@@ -1,5 +1,7 @@
 # Backspin Pult
 
+This is a complete vibe coded projekct, everything here claude does.
+
 DJ-Pult für den Browser mit **Akademie**: die DJ-Basics in 7 Lektionen lernen (Cue, Tempo, Beatmatching, Phrasing, Bass-Swap, Filter, Prüfung) und eigene Songs mixen.
 
 - Zwei Decks mit Jogwheel, Pitch, CUE, Hot Cues, Loops, SYNC
