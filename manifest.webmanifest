@@ -1,7 +1,7 @@
 {
   "name": "Backspin Pult",
   "short_name": "Backspin",
-  "description": "DJ-Pult mit Akademie: die DJ-Basics in 7 Lektionen lernen und eigene Songs mixen.",
+  "description": "DJ controller with an Academy: learn the DJ basics in 7 lessons and mix your own songs.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
@@ -10,7 +10,7 @@
   "orientation": "landscape",
   "background_color": "#0a090b",
   "theme_color": "#0a090b",
-  "lang": "de",
+  "lang": "en",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },

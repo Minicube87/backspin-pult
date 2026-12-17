@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Backspin Pult</title>
 <meta name="theme-color" content="#0a090b">
-<meta name="description" content="DJ-Pult mit Akademie: die DJ-Basics in 7 Lektionen lernen und eigene Songs mixen.">
+<meta name="description" content="DJ controller with an Academy: learn the DJ basics in 7 lessons and mix your own songs.">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -46,9 +46,9 @@ button:active{transform:scale(.93)}
 #lh{font-size:11px;font-weight:800;white-space:nowrap;color:#ffd04a;overflow:hidden;text-overflow:ellipsis}
 </style>
 <div id="app">
-<div class="wf" id="wA"><b>A</b><small>Tippen = Zoom</small><canvas></canvas></div>
+<div class="wf" id="wA"><b>A</b><small>Tap = zoom</small><canvas></canvas></div>
 <div class="wf" id="wB"><b>B</b><canvas></canvas></div>
-<div id="lb"><button id="acadBtn">Akademie</button><div id="lt"><div><b id="ltt">Akademie</b><span id="lh"></span></div><span id="lts">Lerne die DJ-Basics in 7 Lektionen</span></div><button id="lx" hidden aria-label="Lektion beenden">✕</button></div>
+<div id="lb"><button id="acadBtn">Academy</button><div id="lt"><div><b id="ltt">Academy</b><span id="lh"></span></div><span id="lts">Learn the DJ basics in 7 lessons</span></div><button id="lx" hidden aria-label="End lesson">✕</button></div>
 
 <style>
 #main{display:grid;grid-template-columns:minmax(0,1fr) minmax(196px,.6fr) minmax(0,1fr);gap:5px;min-height:0}
@@ -130,7 +130,7 @@ button:active{transform:scale(.93)}
 #xf{--c:#f3eee8;height:32px}
 </style>
 <section id="mx" class="panel">
-  <div class="lbl"><span>Phase</span><span id="dbpm">–</span><button id="help" aria-label="Hilfe">?</button></div>
+  <div class="lbl"><span>Phase</span><span id="dbpm">–</span><button id="help" aria-label="Help">?</button></div>
   <div id="pm"><i class="z"></i><i id="nd" class="off"></i></div>
   <div class="mxg">
     <div class="kc" id="kA"></div>
@@ -187,35 +187,35 @@ button:active{transform:scale(.93)}
 </style>
 <div class="ovl show" id="start"><div class="card">
   <h1>BACKSPIN <i>PULT</i></h1>
-  <p>Zwei Decks und ein Mixer für deine eigenen Songs. BPM und Beatgrid werden beim Laden automatisch erkannt. In der Akademie lernst du die Basics in 7 Lektionen, mit Sternen und XP.</p>
+  <p>Two decks and a mixer for your own songs. BPM and beatgrid are detected automatically when loading. In the Academy you learn the basics in 7 lessons, with stars and XP.</p>
   <div class="cols">
-    <div><b>Laden</b> <span>MP3, WAV, M4A, FLAC aus deinen Dateien. Spotify und Apple Music gehen nicht (Kopierschutz).</span></div>
-    <div><b>Demo-Track</b> <span>Zwei Übungs-Tracks mit 123 und 126 BPM, falls du gleich loslegen willst.</span></div>
-    <div><b>Jogwheel</b> <span>Läuft der Song, schiebst du damit den Beat. Steht er, spulst du damit.</span></div>
-    <div><b>CUE</b> <span>Im Stand setzt CUE den Cue-Punkt. Gedrückt halten hört vor, beim Loslassen springt es zurück.</span></div>
-    <div><b>Pads 1–4</b> <span>Hot Cues: tippen setzt einen Punkt oder springt hin, lange drücken löscht ihn.</span></div>
-    <div><b>LOOP</b> <span>Tippen schaltet den Loop an und aus. Lange drücken ändert die Länge in Beats.</span></div>
-    <div><b>SYNC</b> <span>Gleicht Tempo und Beat ans andere Deck an. Ohne SYNC zu üben lohnt sich.</span></div>
-    <div><b>Mixer</b> <span>HI, MID, LOW, Filter, Kanalfader, Crossfader. Knopf doppelt tippen setzt ihn zurück. Ganz links ist ein Kill.</span></div>
+    <div><b>Load</b> <span>MP3, WAV, M4A or FLAC from your files. Spotify and Apple Music won’t work (copy protection).</span></div>
+    <div><b>Demo-Track</b> <span>Two practice tracks at 123 and 126 BPM if you want to start right away.</span></div>
+    <div><b>Jogwheel</b> <span>While playing, it nudges the beat. When stopped, it scrubs.</span></div>
+    <div><b>CUE</b> <span>When stopped, CUE sets the cue point. Hold it to preview, release to jump back.</span></div>
+    <div><b>Pads 1–4</b> <span>Hot cues: tap to set a point or jump to it, long-press to delete it.</span></div>
+    <div><b>LOOP</b> <span>Tap toggles the loop. Long-press changes its length in beats.</span></div>
+    <div><b>SYNC</b> <span>Matches tempo and beat to the other deck. Practising without SYNC pays off.</span></div>
+    <div><b>Mixer</b> <span>HI, MID, LOW, filter, channel faders, crossfader. Double-tap a knob to reset it. Fully left is a kill.</span></div>
   </div>
-  <p style="font-size:12px">Kopfhörer-Vorhören gibt es nicht, weil ein Handy nur einen Audioausgang hat. Die Tonhöhe ändert sich mit dem Tempo, wie bei Vinyl. Am iPhone muss der Stummschalter aus sein.</p>
-  <div class="cta2"><button class="big" id="goA">Akademie starten</button><button class="big alt" id="go">Frei mixen</button></div>
+  <p style="font-size:12px">There is no headphone cueing because a phone has only one audio output. Pitch changes with tempo, like vinyl. On iPhone, the silent switch must be off.</p>
+  <div class="cta2"><button class="big" id="goA">Start Academy</button><button class="big alt" id="go">Free mix</button></div>
 </div></div>
 
 <div class="ovl" id="menu"><div class="card" style="width:min(420px,100%)">
   <h2 id="mt">Deck A</h2>
   <div class="menu">
     <button data-m="x2">BPM ×2</button><button data-m="h2">BPM ÷2</button>
-    <button data-m="grid">Takt-Eins hierhin</button><button data-m="eject">Auswerfen</button>
-    <button data-m="gm">Raster −10 ms</button><button data-m="gp">Raster +10 ms</button>
+    <button data-m="grid">Set bar 1 here</button><button data-m="eject">Eject</button>
+    <button data-m="gm">Grid −10 ms</button><button data-m="gp">Grid +10 ms</button>
   </div>
-  <p style="font-size:12px;margin-top:8px">Wenn die weißen Rasterlinien nicht auf den Kicks liegen: Song stoppen, mit dem Jogwheel auf einen Kick am Taktanfang drehen und „Takt-Eins hierhin“ tippen.</p>
-  <div style="margin-top:8px"><button class="big" id="mx2" style="height:38px;font-size:13px">Schließen</button></div>
+  <p style="font-size:12px;margin-top:8px">If the white grid lines don’t sit on the kicks: stop the song, turn the jog wheel to a kick at the start of a bar and tap “Set bar 1 here”.</p>
+  <div style="margin-top:8px"><button class="big" id="mx2" style="height:38px;font-size:13px">Close</button></div>
 </div></div>
-<div class="ovl" id="rot"><i></i>Dreh dein Handy ins Querformat</div>
-<div class="ovl" id="acad"><div class="card"><div class="ah"><div><h2>Akademie</h2><span id="lvl"></span></div><div class="xpb"><i id="xpf"></i></div><button id="acx" style="height:34px;padding:0 12px">Schließen</button></div><div class="lessons" id="ll"></div></div></div>
-<div class="ovl" id="li"><div class="card" style="width:min(580px,100%)"><span class="n" id="lin"></span><h2 id="lit" style="margin-top:4px"></h2><p id="lip"></p><div class="goal" id="lig"></div><div class="cta2"><button class="big" id="lgo">Los geht's</button><button class="big alt" id="lback">Zurück</button></div></div></div>
-<div class="ovl" id="lr"><div class="card" style="width:min(520px,100%)"><h2 id="lrt"></h2><div class="stars" id="lrs"></div><ul class="rl" id="lrl"></ul><p id="lrx"></p><div class="cta2"><button class="big" id="lnext">Nächste Lektion</button><button class="big alt" id="lagain">Nochmal</button><button class="big alt" id="lmap">Akademie</button></div></div></div>
+<div class="ovl" id="rot"><i></i>Turn your phone to landscape</div>
+<div class="ovl" id="acad"><div class="card"><div class="ah"><div><h2>Academy</h2><span id="lvl"></span></div><div class="xpb"><i id="xpf"></i></div><button id="acx" style="height:34px;padding:0 12px">Close</button></div><div class="lessons" id="ll"></div></div></div>
+<div class="ovl" id="li"><div class="card" style="width:min(580px,100%)"><span class="n" id="lin"></span><h2 id="lit" style="margin-top:4px"></h2><p id="lip"></p><div class="goal" id="lig"></div><div class="cta2"><button class="big" id="lgo">Let's go</button><button class="big alt" id="lback">Back</button></div></div></div>
+<div class="ovl" id="lr"><div class="card" style="width:min(520px,100%)"><h2 id="lrt"></h2><div class="stars" id="lrs"></div><ul class="rl" id="lrl"></ul><p id="lrx"></p><div class="cta2"><button class="big" id="lnext">Next lesson</button><button class="big alt" id="lagain">Try again</button><button class="big alt" id="lmap">Academy</button></div></div></div>
 <canvas id="fx"></canvas>
 <div id="toast"></div>
 
@@ -279,9 +279,9 @@ function play(d){ensureAudio();if(!d.buf)return;
 function loopOn(d){const b=bd(d),p=pos(d),s=Math.max(0,d.t0+Math.floor((p-d.t0)/b+1e-6)*b);reanchor(d);d.loop={on:true,len:d.loop.len,s,e:Math.min(d.dur,s+d.loop.len*b)};
  if(d.src){d.src.loop=true;d.src.loopStart=d.loop.s;d.src.loopEnd=d.loop.e}}
 function loopOff(d){reanchor(d);d.loop.on=false;if(d.src)d.src.loop=false}
-function doSync(d){ensureAudio();if(L.cur&&!L.done&&L.cur.noSync){toast('SYNC ist in dieser Lektion gesperrt. Du schaffst das per Hand!');return}const o=decks[1-d.i];if(!d.buf||!o.buf){toast('Auf beiden Decks muss ein Song liegen');return}
- const tg=o.bpm*(1+o.pitch)/d.bpm-1;if(Math.abs(tg)>.16){toast('Tempo-Unterschied zu groß (max ±16 %). Probier BPM ×2 oder ÷2 im ⋯-Menü');return}
- setPitch(d,tg);if(d.playing&&o.playing)seek(d,aligned(d,o,false));else if(!d.playing){d.syncArm=true;toast('Tempo angeglichen. Startet beim Play im Takt')}
+function doSync(d){ensureAudio();if(L.cur&&!L.done&&L.cur.noSync){toast('SYNC is locked in this lesson. You can do it by hand!');return}const o=decks[1-d.i];if(!d.buf||!o.buf){toast('Both decks need a song');return}
+ const tg=o.bpm*(1+o.pitch)/d.bpm-1;if(Math.abs(tg)>.16){toast('Tempo difference too big (max ±16 %). Try BPM ×2 or ÷2 in the ⋯ menu');return}
+ setPitch(d,tg);if(d.playing&&o.playing)seek(d,aligned(d,o,false));else if(!d.playing){d.syncArm=true;toast('Tempo matched. Will start in time when you press play')}
  d.ui.sync.classList.add('on');setTimeout(()=>d.ui.sync.classList.remove('on'),300)}
 
 /* ---------- Analyse: BPM, Beatgrid, Wellenform ---------- */
@@ -319,15 +319,15 @@ async function analyze(buf){
 }
 
 async function setTrack(d,buf,name,known){
- if(d.playing)stopSrc(d);busy(d,'Analysiere BPM …');await new Promise(r=>setTimeout(r,40));
- let a;try{a=buf._an||(buf._an=await analyze(buf))}catch(e){busy(d,null);toast('Analyse fehlgeschlagen');return}
+ if(d.playing)stopSrc(d);busy(d,'Analysing BPM …');await new Promise(r=>setTimeout(r,40));
+ let a;try{a=buf._an||(buf._an=await analyze(buf))}catch(e){busy(d,null);toast('Analysis failed');return}
  if(known)a=Object.assign({},a,{bpm:known.bpm,t0:known.t0,cue:known.t0});
  Object.assign(d,{buf,name,dur:buf.duration,bpm:a.bpm,t0:a.t0,amp:a.amp,col:a.col,cue:a.cue,aPos:a.cue,hot:[null,null,null,null],bend:0,syncArm:false,loop:{on:false,len:d.loop.len,s:0,e:0}});
  d.in.gain.value=a.gain;setPitch(d,0);d.ui.el.classList.add('loaded');buildOv(d);renderPads(d);busy(d,null);
 }
-async function loadFile(d,file){ensureAudio();busy(d,'Lade „'+file.name+'“ …');
+async function loadFile(d,file){ensureAudio();busy(d,'Loading “'+file.name+'” …');
  try{const ab=await file.arrayBuffer();const buf=await new Promise((res,rej)=>{const p=ctx.decodeAudioData(ab,res,rej);if(p&&p.then)p.then(res,rej)});await setTrack(d,buf,file.name.replace(/\.[^.]+$/,''))}
- catch(e){busy(d,null);toast('Diese Datei kann ich nicht lesen. MP3, WAV, M4A oder FLAC probieren')}}
+ catch(e){busy(d,null);toast('Can\'t read this file. Try MP3, WAV, M4A or FLAC')}}
 
 const DEMO=[{name:'Demo · Nachtfahrt',bpm:123},{name:'Demo · Ostkai Drift',bpm:126}],demoCache=[];
 async function demoBuf(v){if(demoCache[v])return demoCache[v];
@@ -352,7 +352,7 @@ async function demoBuf(v){if(demoCache[v])return demoCache[v];
  const rb=await new Promise((res,rej)=>{const pr=c.startRendering();if(pr&&pr.then)pr.then(res,rej);else c.oncomplete=e=>res(e.renderedBuffer)}),cl=Math.round(4*4*b*sr),order=[0,0,1,1,2,2,3,2,2,0,0],buf=ctx.createBuffer(2,cl*order.length+sr,sr);
  for(let ch=0;ch<2;ch++){const src=rb.getChannelData(ch),dst=buf.getChannelData(ch),o0=Math.round(.05*sr);order.forEach((k,i)=>dst.set(src.subarray(o0+k*cl,o0+(k+1)*cl),o0+i*cl))}
  return demoCache[v]=buf}
-async function demo(d,v=d.i){ensureAudio();busy(d,'Baue Demo-Track …');const buf=await demoBuf(v);await setTrack(d,buf,DEMO[v].name,{bpm:DEMO[v].bpm,t0:.05})}
+async function demo(d,v=d.i){ensureAudio();busy(d,'Building demo track …');const buf=await demoBuf(v);await setTrack(d,buf,DEMO[v].name,{bpm:DEMO[v].bpm,t0:.05})}
 
 /* ---------- UI-Bausteine ---------- */
 function Slider(el,{min=0,max=1,val=.5,center=null,sens=1,on}){
@@ -372,11 +372,11 @@ function press(btn,{tap,long}){let t,lg=false;btn.addEventListener('pointerdown'
  btn.addEventListener('pointerup',()=>{clearTimeout(t);if(!lg)tap()});btn.addEventListener('pointercancel',()=>clearTimeout(t));btn.addEventListener('contextmenu',e=>e.preventDefault())}
 function busy(d,msg){d.ui.busy.classList.toggle('on',!!msg);d.ui.busy.innerHTML=msg?'<i></i><span></span>':'';if(msg)d.ui.busy.querySelector('span').textContent=msg}
 
-const deckHTML=`<div class="dh"><div class="r1"><b class="tn">Leer</b><button class="mb" aria-label="Deck-Menü">⋯</button><button class="ld">Laden</button></div>
+const deckHTML=`<div class="dh"><div class="r1"><b class="tn">Empty</b><button class="mb" aria-label="Deck menu">⋯</button><button class="ld">Load</button></div>
 <div class="r2"><span class="bpm num">--.-</span><span class="pc">0.0%</span><span class="ob"></span><span class="tm"></span></div></div>
 <canvas class="ovc"></canvas>
-<div class="db"><div class="jw"><canvas class="jog"></canvas><div class="empty"><button class="el">Song laden</button><button class="ed">Demo-Track</button></div><div class="busy"></div></div>
-<div class="pcol"><button class="pp" aria-label="Schneller">+</button><div class="sl v pitch"><i class="mid"></i><i class="th"></i></div><button class="pm" aria-label="Langsamer">−</button></div></div>
+<div class="db"><div class="jw"><canvas class="jog"></canvas><div class="empty"><button class="el">Load song</button><button class="ed">Demo-Track</button></div><div class="busy"></div></div>
+<div class="pcol"><button class="pp" aria-label="Faster">+</button><div class="sl v pitch"><i class="mid"></i><i class="th"></i></div><button class="pm" aria-label="Slower">−</button></div></div>
 <div class="pads">${[0,1,2,3].map(k=>`<button data-h="${k}" style="--hc:${HC[k]}">${k+1}</button>`).join('')}</div>
 <div class="tr"><button class="cue">CUE</button><button class="play" aria-label="Play">▶</button><button class="sync">SYNC</button><button class="lp">LOOP 4</button></div>
 <input type="file" accept="audio/*,.mp3,.wav,.m4a,.aac,.flac,.ogg,.aif,.aiff" hidden>`;
@@ -394,9 +394,9 @@ for(const d of decks){
  const kc=$('#k'+d.n);kc.innerHTML=knobHTML;d.kn={};kc.querySelectorAll('.kn').forEach(k=>{const key=k.dataset.k;d.kn[key]=Knob(k,v=>applyKnob(d,key,v))});
  d.fad=Slider($('#f'+d.n),{min:0,max:1,val:d.i?0:1,sens:1,on:()=>applyFader(d)});d.meter=$('#m'+d.n+' i');
  const pick=()=>{ensureAudio();d.ui.file.click()};q('.ld').addEventListener('click',pick);q('.el').addEventListener('click',pick);
- d.ui.file.addEventListener('change',()=>{const f=d.ui.file.files[0];d.ui.file.value='';if(f){if(d.playing&&effGain(d)>.3){toast('Deck '+d.n+' läuft hörbar. Erst runterfaden oder stoppen');return}loadFile(d,f)}});
+ d.ui.file.addEventListener('change',()=>{const f=d.ui.file.files[0];d.ui.file.value='';if(f){if(d.playing&&effGain(d)>.3){toast('Deck '+d.n+' is audible. Fade it down or stop it first');return}loadFile(d,f)}});
  q('.ed').addEventListener('click',()=>demo(d));
- q('.mb').addEventListener('click',()=>{if(!d.buf){toast('Erst einen Song laden');return}menuDeck=d;$('#mt').textContent='Deck '+d.n+' · '+d.name;$('#menu').classList.add('show')});
+ q('.mb').addEventListener('click',()=>{if(!d.buf){toast('Load a song first');return}menuDeck=d;$('#mt').textContent='Deck '+d.n+' · '+d.name;$('#menu').classList.add('show')});
  d.ui.play.addEventListener('click',()=>play(d));
  d.ui.sync.addEventListener('click',()=>doSync(d));
  d.ui.cue.addEventListener('pointerdown',()=>{ensureAudio();if(!d.buf)return;
@@ -405,7 +405,7 @@ for(const d of decks){
   d.cue=snap(d,d.aPos);d.aPos=Math.max(0,d.cue);emit('cueSet',d)});
  const cueUp=()=>{if(d.cueHold){d.cueHold=false;if(d.playing){stopSrc(d);d.aPos=d.cue;emit('prevEnd',d)}}};
  d.ui.cue.addEventListener('pointerup',cueUp);d.ui.cue.addEventListener('pointercancel',cueUp);
- press(d.ui.lp,{tap:()=>{if(!d.buf)return;d.loop.on?loopOff(d):loopOn(d)},long:()=>{const i=(LOOPS.indexOf(d.loop.len)+1)%LOOPS.length;const wasOn=d.loop.on;if(wasOn)loopOff(d);d.loop.len=LOOPS[i];if(wasOn)loopOn(d);toast('Loop-Länge: '+d.loop.len+' Beats')}});
+ press(d.ui.lp,{tap:()=>{if(!d.buf)return;d.loop.on?loopOff(d):loopOn(d)},long:()=>{const i=(LOOPS.indexOf(d.loop.len)+1)%LOOPS.length;const wasOn=d.loop.on;if(wasOn)loopOff(d);d.loop.len=LOOPS[i];if(wasOn)loopOn(d);toast('Loop length: '+d.loop.len+' beats')}});
  d.ui.pads.forEach((b,k)=>press(b,{tap:()=>{if(!d.buf)return;ensureAudio();
    if(d.hot[k]==null){d.hot[k]=Math.max(0,snap(d,pos(d)));renderPads(d)}
    else if(d.playing){const fr=mod((pos(d)-d.t0)/bd(d),1)*bd(d);seek(d,d.hot[k]+fr)}else{seek(d,d.hot[k]);d.cue=d.hot[k]}},
@@ -423,9 +423,9 @@ function effGain(d){return Math.pow(d.fad.get(),1.6)*(d.i?Math.min(1,2*xf.get())
 let menuDeck=null;
 document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>{const d=menuDeck;if(!d||!d.buf)return;const m=b.dataset.m;
  if(m==='x2'){d.bpm*=2;toast(d.bpm.toFixed(1)+' BPM')}if(m==='h2'){d.bpm/=2;toast(d.bpm.toFixed(1)+' BPM')}
- if(m==='grid'){d.t0=mod(pos(d),4*bd(d));d.cue=pos(d);toast('Takt-Eins gesetzt')}
+ if(m==='grid'){d.t0=mod(pos(d),4*bd(d));d.cue=pos(d);toast('Bar 1 set')}
  if(m==='gm')d.t0-=.01;if(m==='gp')d.t0+=.01;
- if(m==='eject'){if(d.playing&&effGain(d)>.3){toast('Läuft hörbar. Erst runterfaden');return}stopSrc(d);d.buf=null;d.amp=null;d.ui.el.classList.remove('loaded');d.ui.txt={}}
+ if(m==='eject'){if(d.playing&&effGain(d)>.3){toast('Still audible. Fade it down first');return}stopSrc(d);d.buf=null;d.amp=null;d.ui.el.classList.remove('loaded');d.ui.txt={}}
  if(m!=='gm'&&m!=='gp')$('#menu').classList.remove('show')}));
 $('#mx2').addEventListener('click',()=>$('#menu').classList.remove('show'));
 $('#help').addEventListener('click',()=>$('#start').classList.add('show'));
@@ -442,7 +442,7 @@ function buildOv(d){if(!d.amp)return;const c=document.createElement('canvas');c.
  for(let px=0;px<W;px++){const a=Math.floor(px/W*n),b=Math.max(a+1,Math.floor((px+1)/W*n));let pk=0,ci=0;for(let f=a;f<b;f++)if(d.amp[f]>pk){pk=d.amp[f];ci=d.col[f]}
   x.fillStyle=PAL[ci];const h=Math.max(1,pk*H*.5);x.fillRect(px,H/2-h,1,h*2)}d.ovImg=c}
 function drawWave(d,p){const c=d.ui.wc,x=d.ui.wx,W=c.width,H=c.height,mid=H/2;x.fillStyle='#100e11';x.fillRect(0,0,W,H);
- if(!d.amp){x.fillStyle='rgba(255,255,255,.25)';x.font=`${11*dpr}px Inter`;x.fillText('Kein Song geladen',24*dpr,mid+4*dpr);return}
+ if(!d.amp){x.fillStyle='rgba(255,255,255,.25)';x.font=`${11*dpr}px Inter`;x.fillText('No song loaded',24*dpr,mid+4*dpr);return}
  const span=zoom*d.r,st=p-span/2,pps=W/span,n=d.amp.length,step=Math.max(1,Math.round(dpr));
  if(d.loop.on){x.fillStyle='rgba(255,208,74,.12)';x.fillRect((d.loop.s-st)*pps,0,(d.loop.e-d.loop.s)*pps,H)}
  for(let px=0;px<W;px+=step){const f0=Math.floor((st+px/pps)*100),f1=Math.max(f0+1,Math.floor((st+(px+step)/pps)*100));if(f1<=0||f0>=n)continue;
@@ -452,7 +452,7 @@ function drawWave(d,p){const c=d.ui.wc,x=d.ui.wx,W=c.width,H=c.height,mid=H/2;x.
   x.fillStyle=bar?'rgba(255,255,255,.6)':'rgba(255,255,255,.2)';x.fillRect(X,0,bar?2*dpr:dpr,bar?H:H*.18);if(!bar)x.fillRect(X,H*.82,dpr,H*.18)}
  const mk=(t,col)=>{const X=(t-st)*pps;if(X<-10||X>W+10)return;x.fillStyle=col;x.beginPath();x.moveTo(X-5*dpr,H);x.lineTo(X+5*dpr,H);x.lineTo(X,H-7*dpr);x.fill()};
  mk(d.cue,'#fff');d.hot.forEach((h,k)=>h!=null&&mk(h,HC[k]));
- const tg=lessonTarget();if(tg&&tg.d===d.i){const X=(tg.t-st)*pps;x.fillStyle='#b6ff6a';x.fillRect(X-1.5*dpr,0,3*dpr,H);x.font=`800 ${10*dpr}px Inter`;x.fillText('ZIEL',X+4*dpr,11*dpr)}
+ const tg=lessonTarget();if(tg&&tg.d===d.i){const X=(tg.t-st)*pps;x.fillStyle='#b6ff6a';x.fillRect(X-1.5*dpr,0,3*dpr,H);x.font=`800 ${10*dpr}px Inter`;x.fillText('TARGET',X+4*dpr,11*dpr)}
  x.fillStyle=d.i?'#62d8ff':'#ff8a3d';x.fillRect(W/2-dpr,0,2*dpr,H)}
 function drawOv(d,p){const c=d.ui.ov,x=d.ui.ox,W=c.width,H=c.height;x.clearRect(0,0,W,H);if(!d.amp||!d.ovImg)return;x.drawImage(d.ovImg,0,0);
  x.fillStyle='rgba(10,9,11,.55)';x.fillRect(0,0,W*p/d.dur,H);x.fillStyle='#fff';x.fillRect(W*d.cue/d.dur-dpr/2,0,dpr,H);
@@ -474,7 +474,7 @@ function frame(){requestAnimationFrame(frame);const nowF=performance.now(),dtF=M
  for(const d of decks){const u=d.ui,T=u.txt,p=P[d.i];
   if(d.jd&&d.playing&&performance.now()-d.jd.t>90&&d.bend){d.bend=0;applyRate(d)}
   drawWave(d,p);drawOv(d,p);drawJog(d,p);
-  setT(T,'tn',u.tn,d.buf?d.name:'Leer');setT(T,'bpm',u.bpm,d.buf?(d.bpm*(1+d.pitch)).toFixed(1):'--.-');
+  setT(T,'tn',u.tn,d.buf?d.name:'Empty');setT(T,'bpm',u.bpm,d.buf?(d.bpm*(1+d.pitch)).toFixed(1):'--.-');
   setT(T,'pc',u.pc,(d.pitch>=0?'+':'')+(d.pitch*100).toFixed(1)+'%');setT(T,'ob',u.ob,d.buf?'Original '+d.bpm.toFixed(1):'');
   const rem=d.buf?(d.dur-p)/(1+d.pitch):0;setT(T,'tm',u.tm,d.buf?'−'+fmt(rem):'');u.tm.classList.toggle('hot',!!d.buf&&d.playing&&rem<30);
   u.play.classList.toggle('on',d.playing);setT(T,'pl',u.play,d.playing?'❚❚':'▶');u.cue.classList.toggle('on',!!d.buf&&!d.playing&&Math.abs(d.aPos-d.cue)<.03);
@@ -490,8 +490,8 @@ const sfxG=()=>{if(!ctx)return null;if(!ctx._sfx){ctx._sfx=ctx.createGain();ctx.
 function ding(ns){const g=sfxG();if(!g)return;const t=ctx.currentTime;ns.forEach((m,i)=>{const o=ctx.createOscillator(),e=ctx.createGain(),s=t+i*.08;o.type='triangle';o.frequency.value=440*Math.pow(2,(m-69)/12);e.gain.setValueAtTime(.0001,s);e.gain.exponentialRampToValueAtTime(.5,s+.01);e.gain.exponentialRampToValueAtTime(.0001,s+.4);o.connect(e);e.connect(g);o.start(s);o.stop(s+.45)})}
 const wrapB=x=>mod(x+.5,1)-.5,fmtd=x=>(x>0?'+':'')+x.toFixed(2);
 const BT=(d,bar)=>d.t0+bar*4*bd(d);
-const blk=bar=>`Block-Takt ${Math.floor(mod(bar,8))+1}/8 · Schlag ${Math.floor(mod(bar*4,4))+1}`;
-const phaseTip=S=>{if(S.ph===null)return'';const p=S.ph,a=Math.abs(p);if(a<.03)return'Phase synchron';return`B ${p>0?'zu spät → Jog B im Uhrzeigersinn':'zu früh → Jog B gegen den Uhrzeigersinn'} (${Math.round(a*100)} %)`};
+const blk=bar=>`Phrase bar ${Math.floor(mod(bar,8))+1}/8 · beat ${Math.floor(mod(bar*4,4))+1}`;
+const phaseTip=S=>{if(S.ph===null)return'';const p=S.ph,a=Math.abs(p);if(a<.03)return'Phase in sync';return`B ${p>0?'late → jog B clockwise':'early → jog B anticlockwise'} (${Math.round(a*100)} %)`};
 function errAt(){const a=decks[0],vt=ctx.currentTime-lat(),bar=(pos(a,vt)-a.t0)/(4*bd(a));return(bar-Math.round(bar/8)*8)*4}
 function state(){const vt=ctx.currentTime-lat(),[a,b]=decks,S={a,b};S.pa=pos(a,vt);S.pb=pos(b,vt);S.ga=effGain(a);S.gb=effGain(b);
  S.barA=a.buf?(S.pa-a.t0)/(4*bd(a)):0;S.barB=b.buf?(S.pb-b.t0)/(4*bd(b)):0;
@@ -509,67 +509,67 @@ const clashTick=(S,L,dt)=>{if(S.a.playing&&S.b.playing&&S.ga>.4&&S.gb>.4&&S.lowA
 const BEAT=60/123;
 function lessonTarget(){return L.cur&&L.ready&&!L.done&&L.cur.target?L.cur.target(L):null}
 const LESSONS=[
-{id:'cue',t:'Play & Cue',d:'Starten, zurückspringen und den Cue-Punkt auf die Eins setzen.',
- th:'Ein CDJ hat zwei wichtige Tasten. ▶ startet und pausiert. CUE ist dein Lesezeichen: Im Stand setzt CUE den Startpunkt, beim Abspielen springst du mit CUE dorthin zurück. Gedrückt halten spielt ab, Loslassen springt zurück. DJs setzen den Cue fast immer auf die erste Zählzeit eines Takts, die „Eins“. Die langen weißen Linien in der Wellenform oben markieren genau diese Einsen.',
- goal:'den Cue-Punkt von Deck A exakt auf den Drop (Takt 17) setzen.',
+{id:'cue',t:'Play & Cue',d:'Start, jump back and set the cue point on the one.',
+ th:'A CDJ has two key buttons. ▶ starts and pauses. CUE is your bookmark: when stopped, CUE sets the start point; while playing, CUE jumps back there. Holding it plays, releasing jumps back. DJs almost always set the cue on the first beat of a bar, “the one”. The long white lines in the waveform at the top mark exactly these ones.',
+ goal:'set the cue point of deck A exactly on the drop (bar 17).',
  target:L=>L.step>=2&&L.step<=3?{d:0,t:BT(decks[0],16)}:null,
  async setup(){await setupBase({aPlay:false})},
  on(e,d,L){if(d.i)return;if(e==='cueReturn')L.d.ret=true;if(e==='prevEnd')L.d.prev=true},
  steps:[
-  {txt:'Drück ▶ auf Deck A.',ok:S=>S.a.playing},
-  {txt:'Drück CUE, während A läuft. A springt zurück und stoppt.',ok:(S,L)=>L.d.ret},
-  {txt:'Pausiere A (▶) und tipp in die Mini-Übersicht unter dem Titel von A auf die grüne ZIEL-Linie.',live:S=>S.a.playing?'Erst A pausieren':`A: Takt ${Math.floor(S.barA)+1} · Ziel: Takt 17`,ok:S=>!S.a.playing&&S.barA>14.5&&S.barA<17.5},
-  {txt:'Dreh das Jogwheel von A, bis die orange Mittellinie oben genau auf der grünen ZIEL-Linie liegt. Dann CUE tippen.',live:S=>{if(S.a.playing)return'Erst A pausieren (▶)';const x=(S.barA-16)*4;if(Math.abs(x)>6)return`${Math.abs(x/4).toFixed(1)} Takte ${x>0?'zu weit':'zu früh'}: tipp in der Übersicht näher an die grüne Linie`;if(Math.abs(x)<.25)return'Sitzt! Jetzt CUE tippen';return`${Math.abs(x).toFixed(1)} Schläge ${x>0?'zu weit → Jogwheel gegen den Uhrzeigersinn':'zu früh → Jogwheel im Uhrzeigersinn'}`},ok:S=>!S.a.playing&&Math.abs(S.a.cue-BT(S.a,16))<.03},
-  {txt:'Halte CUE gedrückt, um vorzuhören, und lass wieder los.',ok:(S,L)=>L.d.prev}],
- score:L=>({stars:L.t<75?3:L.t<150?2:1,lines:[`Zeit: ${Math.round(L.t)} s`,'✓ Cue sitzt auf der Eins']})},
-{id:'tempo',t:'Tempo angleichen',d:'Pitch-Fader und Feintasten: zwei Tracks gleich schnell machen.',noSync:true,
- th:'Zwei Tracks klingen nur zusammen gut, wenn sie gleich schnell laufen. Das Tempo misst man in BPM, Schlägen pro Minute. Mit dem Pitch-Fader neben dem Jogwheel machst du einen Track schneller oder langsamer. Mit + und − stellst du in 0,1er-Schritten fein nach. Die große Zahl im Deck zeigt das aktuelle Tempo.',
- goal:'Deck B (126 BPM) auf das Tempo von Deck A (123 BPM) bringen, ohne SYNC.',
+  {txt:'Press ▶ on deck A.',ok:S=>S.a.playing},
+  {txt:'Press CUE while A is playing. A jumps back and stops.',ok:(S,L)=>L.d.ret},
+  {txt:'Pause A (▶) and tap the green TARGET line in the mini overview under the title of A.',live:S=>S.a.playing?'Pause A first':`A: bar ${Math.floor(S.barA)+1} · target: bar 17`,ok:S=>!S.a.playing&&S.barA>14.5&&S.barA<17.5},
+  {txt:'Turn the jog wheel of A until the orange centre line at the top sits exactly on the green TARGET line. Then tap CUE.',live:S=>{if(S.a.playing)return'Pause A first (▶)';const x=(S.barA-16)*4;if(Math.abs(x)>6)return`${Math.abs(x/4).toFixed(1)} bars ${x>0?'too far':'too early'}: tap closer to the green line in the overview`;if(Math.abs(x)<.25)return'Spot on! Now tap CUE';return`${Math.abs(x).toFixed(1)} beats ${x>0?'too far → jog wheel anticlockwise':'too early → jog wheel clockwise'}`},ok:S=>!S.a.playing&&Math.abs(S.a.cue-BT(S.a,16))<.03},
+  {txt:'Hold CUE to preview, then let go.',ok:(S,L)=>L.d.prev}],
+ score:L=>({stars:L.t<75?3:L.t<150?2:1,lines:[`Time: ${Math.round(L.t)} s`,'✓ Cue sits on the one']})},
+{id:'tempo',t:'Matching tempo',d:'Pitch fader and fine buttons: make two tracks run at the same speed.',noSync:true,
+ th:'Two tracks only sound good together when they run at the same speed. Tempo is measured in BPM, beats per minute. The pitch fader next to the jog wheel makes a track faster or slower. + and − fine-tune it in 0.1 steps. The big number on the deck shows the current tempo.',
+ goal:'bring deck B (126 BPM) to the tempo of deck A (123 BPM), without SYNC.',
  async setup(){await setupBase()},
- steps:[{txt:'Bring Deck B auf 123.0 BPM: grob mit dem Pitch-Fader, fein mit + und −.',live:S=>`B: ${(S.b.bpm*(1+S.b.pitch)).toFixed(1)} BPM · Δ ${fmtd(S.dB)}`,ok:S=>Math.abs(S.dB)<.05,hold:.6}],
- score:L=>({stars:L.t<20?3:L.t<40?2:1,lines:[`Geschafft in ${Math.round(L.t)} s`,'Unter 20 s gibt es 3 Sterne. Tipp: erst grob, dann fein.']})},
-{id:'match',t:'Beatmatching',d:'Mit dem Jogwheel die Kicks übereinanderlegen und halten.',noSync:true,
- th:'Gleiches Tempo reicht nicht, die Kicks müssen auch gleichzeitig kommen. Klingt es wie Galoppieren (ba-bumm, ba-bumm), liegen sie versetzt. Mit dem Jogwheel schiebst du den Track kurz an (im Uhrzeigersinn) oder bremst ihn (dagegen). Sehen kannst du es oben in den Wellenformen und an der Phasen-Anzeige im Mixer: grün in der Mitte heißt synchron. Läuft das Tempo minimal daneben, driften die Beats langsam auseinander. Dann stellst du mit + und − nach.',
- goal:'Kicks übereinanderlegen und 8 Takte lang zusammenhalten.',
+ steps:[{txt:'Bring deck B to 123.0 BPM: roughly with the pitch fader, finely with + and −.',live:S=>`B: ${(S.b.bpm*(1+S.b.pitch)).toFixed(1)} BPM · Δ ${fmtd(S.dB)}`,ok:S=>Math.abs(S.dB)<.05,hold:.6}],
+ score:L=>({stars:L.t<20?3:L.t<40?2:1,lines:[`Done in ${Math.round(L.t)} s`,'Under 20 s earns 3 stars. Tip: rough first, then fine.']})},
+{id:'match',t:'Beatmatching',d:'Line up the kicks with the jog wheel and keep them together.',noSync:true,
+ th:'Same tempo isn’t enough, the kicks also have to land together. If it sounds like galloping (ba-boom, ba-boom), they’re offset. With the jog wheel you briefly push the track (clockwise) or hold it back (anticlockwise). You can see it in the waveforms at the top and in the phase meter on the mixer: green in the middle means in sync. If the tempo is slightly off, the beats slowly drift apart. Then you correct with + and −.',
+ goal:'line up the kicks and keep them together for 8 bars.',
  async setup(){await setupBase({bBar:0,bBpm:123.3,bOff:.35,fB:1})},
- tick(S,L,dt){if(L.step!==1||S.ph===null)return;const a=Math.abs(S.ph);if(a<.06)L.d.keep=(L.d.keep||0)+dt;else if(a>.1&&(L.d.keep||0)>0){L.d.keep=0;L.d.res=(L.d.res||0)+1;flash('bad');toast('Weggedriftet! Phase korrigieren und Tempo angleichen')}},
+ tick(S,L,dt){if(L.step!==1||S.ph===null)return;const a=Math.abs(S.ph);if(a<.06)L.d.keep=(L.d.keep||0)+dt;else if(a>.1&&(L.d.keep||0)>0){L.d.keep=0;L.d.res=(L.d.res||0)+1;flash('bad');toast('Drifted apart! Fix the phase and match the tempo')}},
  steps:[
-  {txt:'Hör auf die Kicks und dreh das Jogwheel von B, bis sie wie eine einzige klingen.',live:phaseTip,ok:S=>S.ph!==null&&Math.abs(S.ph)<.03,hold:2},
-  {txt:'Halte die Beats 8 Takte lang zusammen. B ist minimal zu schnell, also Tempo mit − nachstellen.',live:(S,L)=>`${Math.floor((L.d.keep||0)/(4*BEAT))}/8 Takte · Δ ${fmtd(S.dB)} BPM · ${phaseTip(S)}`,ok:(S,L)=>(L.d.keep||0)>=32*BEAT}],
- score:L=>{const r=L.d.res||0;return{stars:r===0?3:r<=2?2:1,lines:[`Weggedriftet: ${r}×`,'Profis korrigieren erst das Tempo, dann die Phase.']}}},
-{id:'phrase',t:'Phrasing',d:'Den neuen Track genau am Anfang eines 8-Takt-Blocks starten.',noSync:true,
- th:'Elektronische Musik ist in Blöcken gebaut: 8 Takte zu je 4 Schlägen, also 32 Schläge. Neue Elemente wie Bass, Drop oder Break setzen fast immer am Anfang eines Blocks ein. Startest du den neuen Track genau dann, laufen beide Strukturen parallel und der Übergang klingt wie geplant. Zähl mit: 1-2-3-4, 2-2-3-4 … bis 8-2-3-4. Die nächste Eins ist der Blockstart.',
- goal:'B mit ▶ auf der Eins des nächsten 8-Takt-Blocks von A starten.',
+  {txt:'Listen to the kicks and turn the jog wheel of B until they sound like one.',live:phaseTip,ok:S=>S.ph!==null&&Math.abs(S.ph)<.03,hold:2},
+  {txt:'Keep the beats together for 8 bars. B is slightly too fast, so correct the tempo with −.',live:(S,L)=>`${Math.floor((L.d.keep||0)/(4*BEAT))}/8 bars · Δ ${fmtd(S.dB)} BPM · ${phaseTip(S)}`,ok:(S,L)=>(L.d.keep||0)>=32*BEAT}],
+ score:L=>{const r=L.d.res||0;return{stars:r===0?3:r<=2?2:1,lines:[`Drifted apart: ${r}×`,'Pros fix the tempo first, then the phase.']}}},
+{id:'phrase',t:'Phrasing',d:'Start the new track exactly at the beginning of an 8-bar phrase.',noSync:true,
+ th:'Electronic music is built in phrases: 8 bars of 4 beats each, so 32 beats. New elements like bass, drop or break almost always come in at the start of a phrase. If you start the new track exactly then, both structures run in parallel and the transition sounds planned. Count along: 1-2-3-4, 2-2-3-4 … up to 8-2-3-4. The next one is the start of the phrase.',
+ goal:'start B with ▶ on the one of the next 8-bar phrase of A.',
  async setup(){await setupBase({aBar:4,bMatch:true,fB:.85})},
  on(e,d,L){if(e!=='play'||d.i!==1||!decks[0].playing)return;const err=errAt();L.d.tries=(L.d.tries||0)+1;
-  if(Math.abs(err)<.25){L.d.hit=true;L.d.err=err}else{toast(`${err>0?'Zu spät':'Zu früh'} um ${Math.abs(err).toFixed(2)} Schläge. Nochmal!`);flash('bad');setTimeout(()=>{if(L.cur&&!L.done){const b=decks[1];if(b.playing)stopSrc(b);b.aPos=b.cue}},1300)}},
- steps:[{txt:'Zähl mit und starte B mit ▶ genau auf der nächsten Block-Eins von A.',live:S=>'A: '+blk(S.barA),ok:(S,L)=>L.d.hit}],
- score:L=>{const e=Math.abs(L.d.err);return{stars:e<.06?3:e<.12?2:1,lines:[`Abweichung: ${e.toFixed(2)} Schläge`,`Versuche: ${L.d.tries}`]}}},
-{id:'swap',t:'EQ & Bass-Swap',d:'Neuen Track ohne Bass reinholen und die Bässe auf der Eins tauschen.',
- th:'Zwei Basslines gleichzeitig klingen matschig und überfordern die Anlage. Deshalb holst du den neuen Track mit gekilltem LOW rein, also den LOW-Knopf ganz nach links. Am Anfang eines Blocks tauschst du die Bässe: LOW am alten Track runter, LOW am neuen hoch, beides gleichzeitig. Das ist der Bass-Swap, das wichtigste Werkzeug im Techno.',
- goal:'B ohne Bass einblenden, Bass-Swap auf einer Block-Eins, A ausblenden.',
+  if(Math.abs(err)<.25){L.d.hit=true;L.d.err=err}else{toast(`${err>0?'Too late':'Too early'} by ${Math.abs(err).toFixed(2)} beats. Try again!`);flash('bad');setTimeout(()=>{if(L.cur&&!L.done){const b=decks[1];if(b.playing)stopSrc(b);b.aPos=b.cue}},1300)}},
+ steps:[{txt:'Count along and start B with ▶ exactly on the next phrase one of A.',live:S=>'A: '+blk(S.barA),ok:(S,L)=>L.d.hit}],
+ score:L=>{const e=Math.abs(L.d.err);return{stars:e<.06?3:e<.12?2:1,lines:[`Off by: ${e.toFixed(2)} beats`,`Attempts: ${L.d.tries}`]}}},
+{id:'swap',t:'EQ & bass swap',d:'Bring the new track in without bass and swap the basslines on the one.',
+ th:'Two basslines at once sound muddy and overload the sound system. That’s why you bring the new track in with LOW killed, i.e. the LOW knob fully left. At the start of a phrase you swap the basses: LOW down on the old track, LOW up on the new one, both at the same time. That’s the bass swap, the most important tool in techno.',
+ goal:'fade B in without bass, bass swap on a phrase one, fade A out.',
  async setup(){await setupBase({aBar:8,bBar:8,bMatch:true,fB:0})},
  tick:clashTick,
  steps:[
-  {txt:'Kill den Bass von B: LOW-Knopf von B ganz nach links.',ok:S=>S.lowB<=-.97},
-  {txt:'Zieh den Kanalfader von B langsam ganz hoch.',live:S=>S.lowB>-.9&&S.fB>.3?'Achtung: Bass von B ist an!':'A: '+blk(S.barA),ok:S=>S.fB>=.95},
-  {txt:'Bass-Swap auf der nächsten Block-Eins: LOW A ganz runter, LOW B zurück zur Mitte.',live:S=>'A: '+blk(S.barA),ok:S=>S.lowA<=-.8&&S.lowB>=-.1,done:(S,L)=>{L.d.se=errAt()}},
-  {txt:'Fader A runter. Übergang fertig!',ok:S=>S.fA<=.05}],
- score:L=>{const e=Math.abs(L.d.se),on=e<1.2,c=L.d.clash||0;return{stars:on&&c<1?3:on||c<1?2:1,lines:[on?'✓ Swap auf der Block-Eins':`✗ Swap ${e.toFixed(1)} Schläge neben der Block-Eins`,`${c<1?'✓':'✗'} Bässe gleichzeitig laut: ${c.toFixed(1)} s`]}}},
-{id:'filter',t:'Filter-Übergang',d:'Alten Track per Hochpass ausdünnen, neuen reinholen.',
- th:'Der Filter ist das schnellste Werkzeug für weiche Übergänge. Nach rechts (Hochpass) nimmst du Bass und Wärme raus: Der Track wird dünn und klingt weit weg. Nach links (Tiefpass) klingt er dumpf wie aus dem Nebenraum. Der Klassiker: alten Track per Hochpass ausdünnen, neuen reinholen, alten rausfaden. Doppelt tippen setzt einen Knopf zurück.',
- goal:'Übergang von A nach B nur mit Filter und Fadern.',
+  {txt:'Kill the bass on B: turn the LOW knob of B fully left.',ok:S=>S.lowB<=-.97},
+  {txt:'Slowly push the channel fader of B all the way up.',live:S=>S.lowB>-.9&&S.fB>.3?'Careful: bass on B is on!':'A: '+blk(S.barA),ok:S=>S.fB>=.95},
+  {txt:'Bass swap on the next phrase one: LOW A fully down, LOW B back to the centre.',live:S=>'A: '+blk(S.barA),ok:S=>S.lowA<=-.8&&S.lowB>=-.1,done:(S,L)=>{L.d.se=errAt()}},
+  {txt:'Fader A down. Transition done!',ok:S=>S.fA<=.05}],
+ score:L=>{const e=Math.abs(L.d.se),on=e<1.2,c=L.d.clash||0;return{stars:on&&c<1?3:on||c<1?2:1,lines:[on?'✓ Swap on the phrase one':`✗ Swap ${e.toFixed(1)} beats off the phrase one`,`${c<1?'✓':'✗'} Both basses loud: ${c.toFixed(1)} s`]}}},
+{id:'filter',t:'Filter transition',d:'Thin out the old track with a high-pass, bring the new one in.',
+ th:'The filter is the quickest tool for smooth transitions. To the right (high-pass) you take out bass and warmth: the track gets thin and sounds far away. To the left (low-pass) it sounds muffled, like from the next room. The classic: thin out the old track with a high-pass, bring the new one in, fade the old one out. Double-tap resets a knob.',
+ goal:'transition from A to B using only filter and faders.',
  async setup(){await setupBase({aBar:8,bBar:8,bMatch:true,fB:0})},
  tick:clashTick,
  steps:[
-  {txt:'Dreh den FILTER von A langsam nach rechts, bis über die Hälfte.',ok:S=>S.fltA>=.5},
-  {txt:'Zieh den Kanalfader von B hoch.',ok:S=>S.fB>=.95},
-  {txt:'Fader A runter.',ok:S=>S.fA<=.05},
-  {txt:'FILTER von A zurück in die Mitte (doppelt tippen).',ok:S=>Math.abs(S.fltA)<.02}],
- score:L=>{const c=L.d.clash||0;return{stars:c<1?3:c<3?2:1,lines:[`${c<1?'✓':'✗'} Bässe gleichzeitig laut: ${c.toFixed(1)} s`,'Tipp: Hochpass auf dem alten Track nimmt ihm den Bass gleich mit.']}}},
-{id:'exam',t:'Prüfung: Der ganze Mix',d:'Alles zusammen, ohne SYNC, bevor Track A endet.',noSync:true,
- th:'Jetzt alles zusammen: Tempo angleichen, B auf einer Block-Eins starten, Beats halten, Bass tauschen, A rausfaden. Und das, bevor A zu Ende ist. Bewertet werden fünf Dinge: Tempo, Startpunkt, Phase, Bass-Swap und ob der Übergang fertig wird.',
- goal:'Kompletter Übergang von A nach B ohne SYNC.',
+  {txt:'Slowly turn the FILTER of A to the right, past halfway.',ok:S=>S.fltA>=.5},
+  {txt:'Push the channel fader of B up.',ok:S=>S.fB>=.95},
+  {txt:'Fader A down.',ok:S=>S.fA<=.05},
+  {txt:'FILTER of A back to the centre (double-tap).',ok:S=>Math.abs(S.fltA)<.02}],
+ score:L=>{const c=L.d.clash||0;return{stars:c<1?3:c<3?2:1,lines:[`${c<1?'✓':'✗'} Both basses loud: ${c.toFixed(1)} s`,'Tip: a high-pass on the old track takes its bass out too.']}}},
+{id:'exam',t:'Exam: the full mix',d:'Everything together, without SYNC, before track A ends.',noSync:true,
+ th:'Now everything together: match the tempo, start B on a phrase one, keep the beats together, swap the bass, fade A out. All before A ends. Five things are scored: tempo, start point, phase, bass swap and whether the transition is finished.',
+ goal:'a complete transition from A to B without SYNC.',
  async setup(){await setupBase({aBar:16,fB:0})},
  on(e,d,L){if(e==='play'&&d.i===1&&decks[0].playing)L.d.se=errAt()},
  tick(S,L,dt){const d=L.d;
@@ -577,26 +577,26 @@ const LESSONS=[
   if(S.ph!==null&&S.ga>.3&&S.gb>.3){d.phs=(d.phs||0)+Math.abs(S.ph)*dt;d.pht=(d.pht||0)+dt}
   clashTick(S,L,dt);
   if(S.b.playing&&S.gb>.8&&(S.ga<.05||!S.a.playing))d.fin=true;
-  else if(!S.a.playing&&!(S.b.playing&&S.gb>.5))failLesson('A ist ausgelaufen (oder wurde gestoppt), bevor B übernommen hat. Fang früher an!')},
- steps:[{txt:'Mix von A nach B, bevor A endet. Kein SYNC!',live:S=>`A: noch ${Math.max(0,44-Math.floor(S.barA))} Takte · ${blk(S.barA)} · Δ ${fmtd(S.dB)}`+(S.ph!==null?' · '+phaseTip(S):''),ok:(S,L)=>L.d.fin}],
+  else if(!S.a.playing&&!(S.b.playing&&S.gb>.5))failLesson('A ran out (or was stopped) before B took over. Start earlier!')},
+ steps:[{txt:'Mix from A to B before A ends. No SYNC!',live:S=>`A: ${Math.max(0,44-Math.floor(S.barA))} bars left · ${blk(S.barA)} · Δ ${fmtd(S.dB)}`+(S.ph!==null?' · '+phaseTip(S):''),ok:(S,L)=>L.d.fin}],
  score(L){const d=L.d,ph=d.pht?d.phs/d.pht:1,se=d.se===undefined?99:Math.abs(d.se),c=d.clash||0;
-  const cr=[[d.tempo,'Tempo angeglichen, bevor B hörbar war'],[se<.25,'B auf einer Block-Eins gestartet'+(se<99?` (${se.toFixed(2)} Schläge daneben)`:'')],[ph<.05,`Beats zusammengehalten (Ø ${Math.round(ph*100)} % daneben)`],[c<2*BEAT,`Bass-Swap sauber (${c.toFixed(1)} s Bässe doppelt)`],[true,'Übergang abgeschlossen']];
+  const cr=[[d.tempo,'Tempo matched before B was audible'],[se<.25,'B started on a phrase one'+(se<99?` (${se.toFixed(2)} beats off)`:'')],[ph<.05,`Beats kept together (avg ${Math.round(ph*100)} % off)`],[c<2*BEAT,`Clean bass swap (${c.toFixed(1)} s of double bass)`],[true,'Transition completed']];
   const n=cr.filter(x=>x[0]).length;return{stars:n>=5?3:n>=4?2:1,lines:cr.map(([o,t])=>(o?'✓ ':'✗ ')+t)}}}
 ];
 const L={cur:null,i:0,step:0,hold:0,t:0,d:{},ready:false,done:false};
 let prog={};try{prog=JSON.parse(localStorage.getItem('backspin-acad')||'{}')}catch(_){}
 const saveP=()=>{try{localStorage.setItem('backspin-acad',JSON.stringify(prog))}catch(_){}};
 const xpTot=()=>LESSONS.reduce((s,l)=>s+(prog[l.id]||0)*50,0);
-const LV=[[0,'Schlafzimmer-DJ'],[150,'Warm-up-DJ'],[450,'Resident'],[900,'Headliner']];
+const LV=[[0,'Bedroom DJ'],[150,'Warm-up DJ'],[450,'Resident'],[900,'Headliner']];
 function renderAcad(){const xp=xpTot();let li=0;LV.forEach((l,i)=>{if(xp>=l[0])li=i});const nx=LV[li+1];
- $('#lvl').textContent=`${LV[li][1]} · ${xp} XP`+(nx?` · ${nx[1]} ab ${nx[0]} XP`:'');$('#xpf').style.width=(nx?(xp-LV[li][0])/(nx[0]-LV[li][0])*100:100)+'%';
- $('#ll').innerHTML=LESSONS.map((l,i)=>{const s=prog[l.id]||0,lock=i>0&&!(prog[LESSONS[i-1].id]>0);return`<button class="ls${lock?' lock':''}" data-i="${i}"><span class="n">Lektion ${i+1}</span><b>${l.t}</b><small>${l.d}</small><span class="st">${'★'.repeat(s)}${'☆'.repeat(3-s)}</span></button>`}).join('')}
-$('#ll').addEventListener('click',e=>{const b=e.target.closest('.ls');if(!b)return;if(b.classList.contains('lock')){toast('Schließ erst die Lektion davor ab');return}openLesson(+b.dataset.i)});
+ $('#lvl').textContent=`${LV[li][1]} · ${xp} XP`+(nx?` · ${nx[1]} at ${nx[0]} XP`:'');$('#xpf').style.width=(nx?(xp-LV[li][0])/(nx[0]-LV[li][0])*100:100)+'%';
+ $('#ll').innerHTML=LESSONS.map((l,i)=>{const s=prog[l.id]||0,lock=i>0&&!(prog[LESSONS[i-1].id]>0);return`<button class="ls${lock?' lock':''}" data-i="${i}"><span class="n">Lesson ${i+1}</span><b>${l.t}</b><small>${l.d}</small><span class="st">${'★'.repeat(s)}${'☆'.repeat(3-s)}</span></button>`}).join('')}
+$('#ll').addEventListener('click',e=>{const b=e.target.closest('.ls');if(!b)return;if(b.classList.contains('lock')){toast('Finish the previous lesson first');return}openLesson(+b.dataset.i)});
 function openAcad(){renderAcad();['start','lr','li'].forEach(i=>$('#'+i).classList.remove('show'));$('#acad').classList.add('show')}
-function openLesson(i){const l=LESSONS[i];L.i=i;$('#lin').textContent='Lektion '+(i+1);$('#lit').textContent=l.t;$('#lip').textContent=l.th;$('#lig').textContent='Ziel: '+l.goal+(l.noSync?' SYNC ist hier gesperrt.':'');
+function openLesson(i){const l=LESSONS[i];L.i=i;$('#lin').textContent='Lesson '+(i+1);$('#lit').textContent=l.t;$('#lip').textContent=l.th;$('#lig').textContent='Goal: '+l.goal+(l.noSync?' SYNC is locked here.':'');
  ['acad','lr'].forEach(x=>$('#'+x).classList.remove('show'));$('#li').classList.add('show')}
 async function runLesson(){ensureAudio();$('#li').classList.remove('show');$('#lr').classList.remove('show');const l=LESSONS[L.i];Object.assign(L,{cur:l,step:0,hold:0,t:0,d:{},ready:false,done:false});
- $('#ltt').textContent=`L${L.i+1} · ${l.t}`;$('#lts').textContent='Wird vorbereitet …';$('#lh').textContent='';$('#lx').hidden=false;
+ $('#ltt').textContent=`L${L.i+1} · ${l.t}`;$('#lts').textContent='Preparing …';$('#lh').textContent='';$('#lx').hidden=false;
  await l.setup(L);if(L.cur!==l)return;L.ready=true;barStep()}
 function barStep(){const l=L.cur,st=l.steps[L.step];$('#ltt').textContent=`L${L.i+1} · ${L.step+1}/${l.steps.length}`;$('#lts').textContent=st?st.txt:''}
 function flash(c){const b=$('#lb');b.classList.remove('ok','bad');void b.offsetWidth;b.classList.add(c);setTimeout(()=>b.classList.remove(c),700)}
@@ -605,14 +605,14 @@ function lessonTick(dt,S){if(!L.cur||!L.ready||L.done)return;L.t+=dt;const l=L.c
  if(st.ok(S,L)){L.hold+=dt;if(L.hold>=(st.hold||0)){if(st.done)st.done(S,L);L.step++;L.hold=0;if(L.step>=l.steps.length){finishLesson();return}ding([84,91]);flash('ok');barStep()}}else L.hold=0;
  const h=st.live?st.live(S,L):'';if($('#lh').textContent!==h)$('#lh').textContent=h}
 function emit(e,d){if(L.cur&&L.ready&&!L.done&&L.cur.on)L.cur.on(e,d,L)}
-function exitLesson(){L.cur=null;$('#ltt').textContent='Akademie';$('#lts').textContent='Lerne die DJ-Basics in 7 Lektionen';$('#lh').textContent='';$('#lx').hidden=true}
+function exitLesson(){L.cur=null;$('#ltt').textContent='Academy';$('#lts').textContent='Learn the DJ basics in 7 lessons';$('#lh').textContent='';$('#lx').hidden=true}
 function failLesson(msg){L.done=true;flash('bad');showResult(0,[msg],false)}
 function finishLesson(){L.done=true;const r=L.cur.score(L),old=prog[L.cur.id]||0;if(r.stars>old){prog[L.cur.id]=r.stars;saveP()}showResult(r.stars,r.lines,true,Math.max(0,r.stars-old)*50)}
 function showResult(stars,lines,ok,xp=0){
- $('#lrt').textContent=ok?(stars===3?'Perfekt!':stars===2?'Stark!':'Geschafft!'):'Nicht geschafft';
+ $('#lrt').textContent=ok?(stars===3?'Perfect!':stars===2?'Great!':'Done!'):'Not passed';
  $('#lrs').innerHTML=[0,1,2].map(i=>`<i class="${i<stars?'on':''}" style="animation-delay:${.15+i*.25}s">★</i>`).join('');
  const ul=$('#lrl');ul.innerHTML='';lines.forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.appendChild(li)});
- $('#lrx').textContent=xp?`+${xp} XP`:ok?'Keine neuen Sterne. Schaffst du mehr?':'';
+ $('#lrx').textContent=xp?`+${xp} XP`:ok?'No new stars. Can you do better?':'';
  $('#lnext').style.display=ok&&L.i<LESSONS.length-1?'':'none';
  $('#lr').classList.add('show');if(ok){ding([72,76,79,84]);if(stars>=2)confetti(stars*40)}else ding([60,56])}
 $('#lnext').addEventListener('click',()=>{exitLesson();openLesson(L.i+1)});
@@ -621,7 +621,7 @@ $('#lmap').addEventListener('click',()=>{exitLesson();openAcad()});
 $('#lgo').addEventListener('click',runLesson);$('#lback').addEventListener('click',openAcad);
 $('#acx').addEventListener('click',()=>$('#acad').classList.remove('show'));
 $('#acadBtn').addEventListener('click',()=>{ensureAudio();openAcad()});
-$('#lx').addEventListener('click',()=>{exitLesson();toast('Lektion beendet')});
+$('#lx').addEventListener('click',()=>{exitLesson();toast('Lesson ended')});
 $('#goA').addEventListener('click',()=>{goFull();ensureAudio();$('#start').classList.remove('show');resize();openAcad()});
 const fxc=$('#fx'),fxx=fxc.getContext('2d'),parts=[];
 function confetti(n){fxc.width=innerWidth*dpr;fxc.height=innerHeight*dpr;for(let i=0;i<n;i++)parts.push({x:Math.random()*innerWidth,y:innerHeight+10,vx:(Math.random()-.5)*160,vy:-(350+Math.random()*420),r:Math.random()*6,vr:(Math.random()-.5)*10,c:['#ff8a3d','#62d8ff','#ffd04a','#fff'][i%4],l:2.4})}
